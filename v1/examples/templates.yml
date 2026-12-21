@@ -1,0 +1,17 @@
+templates:
+  - identifier: 12M fixed
+    repayment_type: french
+    rate_index: none
+    fixed_rate_periods: 12
+    periods_until_maturity: 12
+    payment_frequency: 1
+    client_margin: 0.015
+    share_of_origination: 0.6
+  - identifier: 18M floating
+    repayment_type: bullet
+    rate_index: euribor3m
+    fixed_rate_periods: 0
+    periods_until_maturity: 18
+    payment_frequency: 3
+    client_margin: 0.017
+    share_of_origination: 0.4

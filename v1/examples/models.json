@@ -1,0 +1,42 @@
+{
+  "n_sim": 64,
+  "seed": 2026,
+  "time_grid": {
+    "start_date": "2026-01-01",
+    "horizon": 2,
+    "frequency": 1
+  },
+  "rates": {
+    "model": "hull_white",
+    "mean_reversion": 0.12,
+    "volatility": 0.009,
+    "reference_index": "euribor3m",
+    "basis_spreads": {
+      "euribor1m": -0.0007,
+      "euribor6m": 0.0012,
+      "euribor12m": 0.002
+    },
+    "zero_rates": {
+      "1": 0.021,
+      "3": 0.023,
+      "6": 0.024,
+      "12": 0.025,
+      "24": 0.027,
+      "36": 0.028,
+      "48": 0.029
+    },
+    "liquidity_premium_rates": {
+      "3": 0.001,
+      "12": 0.0025,
+      "24": 0.0035
+    }
+  },
+  "volume": {
+    "model": "planned_growth",
+    "annual_growth": 0.02
+  },
+  "prepayment": {
+    "model": "constant",
+    "const_cpr": 0.05
+  }
+}

@@ -1,0 +1,4 @@
+leg,amount,maturity_date,rate
+funding_tickets,220000,2026-04-01,0.0235
+funding_tickets,50000,2027-01-01,0.025
+lp_tickets,200000,2027-07-01,0.0025

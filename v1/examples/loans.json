@@ -1,0 +1,48 @@
+[
+  {
+    "id": "fixed",
+    "start": "2025-01-01",
+    "maturity_date": "2028-01-01",
+    "amount": 150000,
+    "loan_type": "french",
+    "payment_frequency": 1,
+    "rate_conditions": {
+      "rate_type": "fixed",
+      "client_rate": 0.04,
+      "benchmark_rate": 0.025,
+      "liquidity_premium": 0.003
+    }
+  },
+  {
+    "id": "floating",
+    "start": "2026-01-01",
+    "maturity_date": "2027-07-01",
+    "amount": 200000,
+    "loan_type": "bullet",
+    "payment_frequency": 3,
+    "rate_conditions": {
+      "rate_type": "floating",
+      "rate_index": "euribor3m",
+      "client_rate": 0.038,
+      "benchmark_rate": 0.023,
+      "liquidity_premium": 0.0025,
+      "next_fixing_date": "2026-04-01"
+    }
+  },
+  {
+    "id": "mixed",
+    "start": "2026-01-01",
+    "maturity_date": "2028-01-01",
+    "amount": 100000,
+    "loan_type": "french",
+    "payment_frequency": 3,
+    "rate_conditions": {
+      "rate_type": "mixed",
+      "rate_index": "euribor6m",
+      "client_rate": 0.039,
+      "benchmark_rate": 0.024,
+      "liquidity_premium": 0.003,
+      "next_fixing_date": "2027-01-01"
+    }
+  }
+]
